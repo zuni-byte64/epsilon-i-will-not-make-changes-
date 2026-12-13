@@ -1,0 +1,5 @@
+# Only the settings this project relies on. `supabase init` may add more.
+[functions.submit]
+# The endpoint is public by design: it is protected by Cloudflare Turnstile,
+# an Origin allow-list and the database rate limiter instead of a user JWT.
+verify_jwt = false
